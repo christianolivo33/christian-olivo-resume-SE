@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Interactive Resume</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="brand">Christian Olivo</div>
+        <nav class="site-nav" aria-label="Primary navigation">
+            <a href="#about" class="nav-link active">About</a>
+            <a href="#experience" class="nav-link">Experience</a>
+            <a href="#projects" class="nav-link">Projects</a>
+            <a href="#skills" class="nav-link">Skills</a>
+            <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+        <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">☾</button>
+    </header>
+
+    <main>
+        <section class="hero" id="about">
+            <div class="hero-copy">
+                <p class="eyebrow">Interactive Resume</p>
+                <h1>Hi, I’m Christian. I build digital experiences that convert.</h1>
+                <p class="hero-text">Software engineering leader focused on customer-driven products, scalable web apps,
+                    and polished engineering execution.</p>
+                <div class="hero-actions">
+                    <a class="button primary" href="#contact">Let’s connect</a>
+                    <a class="button secondary" href="#projects">See work</a>
+                </div>
+            </div>
+            <div class="hero-panel" aria-hidden="true">
+                <div class="panel-card">
+                    <span>Live Preview</span>
+                    <h2>Engineering + Design</h2>
+                    <p>Interactive resume built to stand out with motion, storytelling, and clean structure.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block section-accent" id="experience">
+            <div class="section-header">
+                <span class="section-tag">01</span>
+                <div>
+                    <h2>Experience</h2>
+                    <p>Highlights of career impact, product leadership, and engineering delivery.</p>
+                </div>
+            </div>
+            <div class="timeline">
+                <button class="timeline-item active" data-detail="detail-1">Senior Developer</button>
+                <button class="timeline-item" data-detail="detail-2">Team Lead</button>
+                <button class="timeline-item" data-detail="detail-3">Product Engineer</button>
+            </div>
+            <div class="timeline-detail" id="detail-1">
+                <h3>Senior Developer</h3>
+                <span>2023–Present · Innovate Labs</span>
+                <ul>
+                    <li>Led end-to-end launch of analytics portal used by 20k+ customers.</li>
+                    <li>Reduced onboarding time by 40% through guided product flows.</li>
+                    <li>Built a reusable component library that cut shipping time in half.</li>
+                </ul>
+            </div>
+            <div class="timeline-detail hidden" id="detail-2">
+                <h3>Team Lead</h3>
+                <span>2021–2023 · Nexus Systems</span>
+                <ul>
+                    <li>Coached engineers to scale microservices and improve code quality.</li>
+                    <li>Defined sprint outcomes and launched four major releases per year.</li>
+                    <li>Championed cross-functional collaboration across product, design, and support.</li>
+                </ul>
+            </div>
+            <div class="timeline-detail hidden" id="detail-3">
+                <h3>Product Engineer</h3>
+                <span>2018–2021 · BrightOps</span>
+                <ul>
+                    <li>Designed user flows for a CRM platform used by 10,000+ teams.</li>
+                    <li>Implemented front-end architecture for performance and accessibility.</li>
+                    <li>Automated release pipelines and introduced quality metrics.</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section-block" id="projects">
+            <div class="section-header">
+                <span class="section-tag">02</span>
+                <div>
+                    <h2>Projects</h2>
+                    <p>Showcasing a few high-impact projects with measurable outcomes.</p>
+                </div>
+            </div>
+            <div class="project-grid">
+                <article class="project-card reveal">
+                    <span>Product Launch</span>
+                    <h3>Revenue dashboard</h3>
+                    <p>Delivered a reporting experience that increased adoption by 65% and improved decision velocity.
+                    </p>
+                </article>
+                <article class="project-card reveal">
+                    <span>Experience Design</span>
+                    <h3>Onboarding workflow</h3>
+                    <p>Created a guided setup flow that reduced time to value for new users by 42%.</p>
+                </article>
+                <article class="project-card reveal">
+                    <span>Platform Scale</span>
+                    <h3>Component library</h3>
+                    <p>Built a shared UI system to help teams ship faster with consistent, accessible interfaces.</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="section-block section-accent" id="skills">
+            <div class="section-header">
+                <span class="section-tag">03</span>
+                <div>
+                    <h2>Skills</h2>
+                    <p>Engineering, leadership, and product craft shaped for modern teams.</p>
+                </div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-card reveal">
+                    <h3>Web Development</h3>
+                    <p>React, JavaScript, TypeScript, HTML, CSS, performance optimization.</p>
+                </div>
+                <div class="skill-card reveal">
+                    <h3>Product Leadership</h3>
+                    <p>Roadmapping, stakeholder alignment, user research, launch planning.</p>
+                </div>
+                <div class="skill-card reveal">
+                    <h3>Systems & Scale</h3>
+                    <p>Microservices, API design, observability, deployment automation.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="section-block" id="contact">
+            <div class="section-header">
+                <span class="section-tag">04</span>
+                <div>
+                    <h2>Contact</h2>
+                    <p>Ready to collaborate on your next product or engineering team challenge.</p>
+                </div>
+            </div>
+            <div class="contact-panel reveal">
+                <div>
+                    <h3>Let’s build something memorable.</h3>
+                    <p>Reach out with a brief note about your opportunity and I’ll respond quickly.</p>
+                </div>
+                <a class="button primary" href="mailto:hello@example.com">Email me</a>
+            </div>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
